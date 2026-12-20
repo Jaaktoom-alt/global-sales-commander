@@ -204,6 +204,65 @@ fig_trend.update_layout(
 )
 st.plotly_chart(fig_trend, use_container_width=True)
 
+
+st.subheader("🔎 Müügianalüüsi automaatsed järeldused")
+st.caption("Järeldused arvutatakse uuesti vastavalt valitud kuupäevadele ja filtritele.")
+
+region_summary = (
+    filtered.groupby("Piirkond", as_index=False)
+    .agg(Müügitulu=("Müügisumma", "sum"), Kasum=("Kasum", "sum"))
+)
+region_summary["Marginaal_pct"] = (
+    region_summary["Kasum"] / region_summary["Müügitulu"].replace(0, pd.NA) * 100
+)
+category_summary = (
+    filtered.groupby("Tootekategooria", as_index=False)
+    .agg(Müügitulu=("Müügisumma", "sum"), Kasum=("Kasum", "sum"))
+)
+category_summary["Marginaal_pct"] = (
+    category_summary["Kasum"] / category_summary["Müügitulu"].replace(0, pd.NA) * 100
+)
+segment_summary = (
+    filtered.groupby("Kliendisegment", as_index=False)
+    .agg(Müügitulu=("Müügisumma", "sum"), Kasum=("Kasum", "sum"))
+)
+segment_summary["Marginaal_pct"] = (
+    segment_summary["Kasum"] / segment_summary["Müügitulu"].replace(0, pd.NA) * 100
+)
+
+insight_cols = st.columns(3)
+
+if not region_summary.empty:
+    top_region = region_summary.loc[region_summary["Müügisumma"].idxmax()]
+    with insight_cols[0]:
+        st.markdown("**🏆 Suurima müügituluga piirkond**")
+        st.markdown(f"### {top_region['Piirkond']}")
+        st.write(f"Müügitulu: **€{top_region['Müügitulu']:,.2f}**")
+        st.write(f"Kasum: €{top_region['Kasum']:,.2f}")
+
+if not category_summary.empty:
+    top_category = category_summary.loc[category_summary["Kasum"].idxmax()]
+    with insight_cols[1]:
+        st.markdown("**💰 Suurima kogukasumiga kategooria**")
+        st.markdown(f"### {top_category['Tootekategooria']}")
+        st.write(f"Kasum: **€{top_category['Kasum']:,.2f}**")
+        st.write(f"Müügitulu: €{top_category['Müügitulu']:,.2f}")
+
+valid_segments = segment_summary.dropna(subset=["Marginaal_pct"])
+if not valid_segments.empty:
+    weakest_segment = valid_segments.loc[valid_segments["Marginaal_pct"].idxmin()]
+    with insight_cols[2]:
+        st.markdown("**⚠️ Madalaima kasumimarginaaliga segment**")
+        st.markdown(f"### {weakest_segment['Kliendisegment']}")
+        st.write(f"Marginaal: **{weakest_segment['Marginaal_pct']:.1f}%**")
+        st.write(f"Kasum: €{weakest_segment['Kasum']:,.2f}")
+
+st.caption(
+    "Tõlgendus: suurim müügitulu ei tähenda automaatselt suurimat kasumlikkust. "
+    "Madalaima marginaaliga segment vajab täiendavat uurimist; üksnes see näitaja "
+    "ei tõesta, miks tulemus on nõrgem."
+)
+
 with st.expander("Vaata filtreeritud andmetabelit"):
     st.dataframe(
         filtered.sort_values("Kuupäev", ascending=False),
@@ -216,6 +275,12 @@ with st.expander("Vaata filtreeritud andmetabelit"):
         "filtreeritud_myygiandmed.csv",
         "text/csv",
     )
+
+st.caption(
+    f"Automaatne andmeallika kontroll toimub iga {refresh_seconds} sekundi järel. "
+    "Kontroll käivitub ajal, mil rakenduse vaade on avatud."
+)
+
 
 st.caption(
     f"Automaatne andmeallika kontroll toimub iga {refresh_seconds} sekundi järel. "
