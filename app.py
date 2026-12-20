@@ -194,8 +194,8 @@ profit_total = filtered["Kasum"].sum() if not filtered.empty else 0.0
 margin = (100 * profit_total / sales_total) if sales_total != 0 else None
 
 k1, k2, k3 = st.columns(3)
-k1.metric("Müügisumma kokku", money(sales_total) + " rahaühikut")
-k2.metric("Kasum kokku", money(profit_total) + " rahaühikut")
+k1.metric("Müügisumma kokku (rahaühikut)", money(sales_total))
+k2.metric("Kasum kokku (rahaühikut)", money(profit_total))
 k3.metric("Kasumimarginaal", f"{margin:.2f}%" if margin is not None else "Ei saa arvutada")
 st.caption(f"Näidatavaid müügikirjeid: **{len(filtered)}**")
 
