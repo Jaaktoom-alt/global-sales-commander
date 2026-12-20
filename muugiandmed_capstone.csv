@@ -1,0 +1,621 @@
+﻿Kuupäev,Piirkond,Tootekategooria,Müügisumma,Kasum,Allahindlus,Kliendisegment
+2023-08-08,Aasia,Rõivad,179.45,14.36,0.067,Jaekliendid
+2023-01-16,Euroopa,Rõivad,425.12,236.31,0.028,Jaekliendid
+2023-02-25,Euroopa,Kosmeetika,329.15,63.21,0.087,VIP-kliendid
+2023-07-07,Euroopa,Mööbel,7460.05,939.12,0.093,Väikesed ja keskmise suurusega ettevõtted
+2023-05-07,Euroopa,Kosmeetika,643.73,190.82,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-08-15,Aasia,Rõivad,772.29,204.9,0.147,Suurettevõtted
+2023-01-03,Aasia,Mööbel,2632.56,182.0,0.175,Suurettevõtted
+2023-10-30,Aasia,Mööbel,3942.18,510.0,0.078,Väikesed ja keskmise suurusega ettevõtted
+2023-08-08,USA,Mööbel,6850.1,1302.49,0.046,Väikesed ja keskmise suurusega ettevõtted
+2023-05-25,Euroopa,Tehnika,3716.35,317.04,0.09,Väikesed ja keskmise suurusega ettevõtted
+2023-06-28,Euroopa,Rõivad,300.18,38.86,0.113,Väikesed ja keskmise suurusega ettevõtted
+2023-12-09,Euroopa,Tehnika,3624.69,227.01,0.22,Suurettevõtted
+2023-06-11,Euroopa,Mööbel,3641.94,716.98,0.0,Jaekliendid
+2023-06-04,Euroopa,Tehnika,939.51,123.95,0.038,Jaekliendid
+2023-08-30,USA,Tehnika,1662.51,67.02,0.113,Väikesed ja keskmise suurusega ettevõtted
+2023-08-02,Aasia,Tehnika,857.79,223.37,0.03,Jaekliendid
+2023-06-13,Euroopa,Kosmeetika,157.84,53.2,0.071,VIP-kliendid
+2023-10-08,USA,Tehnika,3538.83,273.46,0.051,Väikesed ja keskmise suurusega ettevõtted
+2023-09-20,Aasia,Kosmeetika,226.13,124.51,0.135,Suurettevõtted
+2023-10-18,Aasia,Kosmeetika,250.68,126.74,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-12-15,Aasia,Mööbel,3011.64,495.79,0.079,Jaekliendid
+2023-12-17,Aasia,Kosmeetika,309.0,163.88,0.09,Jaekliendid
+2023-08-08,USA,Rõivad,415.87,94.19,0.102,Jaekliendid
+2023-07-11,Euroopa,Mööbel,7225.0,1252.04,0.006,Jaekliendid
+2023-12-24,USA,Rõivad,470.8,137.31,0.111,Jaekliendid
+2023-01-16,Euroopa,Mööbel,1486.48,391.17,0.008,Jaekliendid
+2023-08-11,Aasia,Tehnika,2109.55,59.2,0.116,Jaekliendid
+2023-06-11,Euroopa,Rõivad,341.37,101.43,0.049,Jaekliendid
+2023-11-30,Aasia,Tehnika,3665.12,409.1,0.09,Jaekliendid
+2023-12-21,Euroopa,Rõivad,501.47,181.3,0.11,VIP-kliendid
+2023-07-14,USA,Kosmeetika,169.9,3.44,0.066,Jaekliendid
+2023-04-02,Aasia,Tehnika,1664.5,92.42,0.058,Jaekliendid
+2023-12-24,Aasia,Tehnika,851.68,142.45,0.046,Jaekliendid
+2023-12-21,Euroopa,Tehnika,980.46,165.15,0.087,Jaekliendid
+2023-04-17,USA,Tehnika,2551.45,480.19,0.019,Jaekliendid
+2023-01-22,Aasia,Tehnika,2796.33,274.71,0.083,VIP-kliendid
+2023-09-02,USA,Kosmeetika,252.22,65.2,0.036,Jaekliendid
+2023-12-07,USA,Tehnika,2727.22,128.22,0.132,Väikesed ja keskmise suurusega ettevõtted
+2023-06-19,Aasia,Mööbel,3446.38,372.3,0.093,Jaekliendid
+2023-10-09,Euroopa,Rõivad,1305.0,232.77,0.231,Suurettevõtted
+2023-06-06,USA,Mööbel,13398.04,2195.87,0.121,Suurettevõtted
+2023-10-15,Aasia,Mööbel,12410.5,2011.69,0.108,Väikesed ja keskmise suurusega ettevõtted
+2023-08-22,USA,Tehnika,1000.82,131.15,0.077,Jaekliendid
+2023-07-21,Aasia,Kosmeetika,377.92,129.19,0.167,Suurettevõtted
+2023-01-05,Aasia,Rõivad,149.53,130.19,0.08,Jaekliendid
+2023-11-27,USA,Tehnika,3654.36,185.32,0.139,Väikesed ja keskmise suurusega ettevõtted
+2023-12-25,Euroopa,Tehnika,1782.48,193.16,0.064,Jaekliendid
+2023-09-09,USA,Tehnika,779.02,64.91,0.046,Jaekliendid
+2023-04-09,Aasia,Tehnika,1627.55,207.24,0.051,Jaekliendid
+2023-05-21,Euroopa,Tehnika,3129.53,670.23,0.022,Jaekliendid
+2023-12-15,Euroopa,Mööbel,2369.09,384.52,0.111,Väikesed ja keskmise suurusega ettevõtted
+2023-04-17,USA,Tehnika,1079.7,197.49,0.035,Jaekliendid
+2023-06-28,Euroopa,Rõivad,164.3,35.6,0.06,Väikesed ja keskmise suurusega ettevõtted
+2023-02-12,USA,Mööbel,4393.65,608.97,0.138,Suurettevõtted
+2023-03-27,Euroopa,Mööbel,2854.37,276.68,0.176,Suurettevõtted
+2023-10-10,USA,Kosmeetika,630.74,176.88,0.102,Väikesed ja keskmise suurusega ettevõtted
+2023-06-15,Aasia,Tehnika,2255.83,278.3,0.129,Suurettevõtted
+2023-02-18,Aasia,Tehnika,1252.87,158.0,0.1,Jaekliendid
+2023-03-02,Aasia,Kosmeetika,195.31,-17.25,0.041,Jaekliendid
+2023-11-03,Euroopa,Mööbel,1401.17,361.92,0.026,Jaekliendid
+2023-10-06,Aasia,Tehnika,1588.59,240.92,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-09-02,Aasia,Rõivad,460.05,86.99,0.097,Väikesed ja keskmise suurusega ettevõtted
+2023-08-10,Euroopa,Rõivad,213.99,57.98,0.073,Jaekliendid
+2023-01-02,Aasia,Mööbel,1846.32,415.11,0.096,Väikesed ja keskmise suurusega ettevõtted
+2023-11-27,Aasia,Tehnika,1672.28,277.91,0.074,Jaekliendid
+2023-12-20,USA,Rõivad,361.0,80.08,0.145,Jaekliendid
+2023-12-02,USA,Tehnika,1706.46,172.2,0.124,Väikesed ja keskmise suurusega ettevõtted
+2023-10-16,Aasia,Tehnika,624.16,66.46,0.139,Jaekliendid
+2023-03-08,USA,Rõivad,754.36,264.38,0.019,Jaekliendid
+2023-11-19,USA,Tehnika,2140.62,200.76,0.07,Jaekliendid
+2023-02-24,Euroopa,Tehnika,909.04,136.57,0.075,Jaekliendid
+2023-12-20,Euroopa,Tehnika,4280.91,370.81,0.069,Jaekliendid
+2023-11-27,USA,Tehnika,1589.41,87.72,0.158,Suurettevõtted
+2023-05-22,Euroopa,Rõivad,485.38,171.58,0.082,VIP-kliendid
+2023-12-01,USA,Rõivad,514.66,114.18,0.105,Jaekliendid
+2023-05-22,USA,Tehnika,2699.7,334.43,0.068,Jaekliendid
+2023-03-02,Euroopa,Rõivad,313.38,85.82,0.096,Väikesed ja keskmise suurusega ettevõtted
+2023-01-08,Aasia,Kosmeetika,291.76,33.69,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-12-31,Aasia,Rõivad,427.65,179.31,0.097,Väikesed ja keskmise suurusega ettevõtted
+2023-06-10,Aasia,Mööbel,1641.88,328.84,0.044,Jaekliendid
+2023-12-19,Aasia,Rõivad,195.87,78.5,0.054,Jaekliendid
+2023-11-27,Euroopa,Tehnika,1450.48,133.53,0.068,Jaekliendid
+2023-06-02,USA,Kosmeetika,474.05,157.88,0.082,Väikesed ja keskmise suurusega ettevõtted
+2023-02-26,USA,Kosmeetika,243.93,61.5,0.089,Väikesed ja keskmise suurusega ettevõtted
+2023-07-30,Aasia,Kosmeetika,281.24,38.27,0.066,Jaekliendid
+2023-04-11,USA,Tehnika,2063.87,123.21,0.087,Väikesed ja keskmise suurusega ettevõtted
+2023-01-02,USA,Tehnika,4475.04,619.29,0.057,Jaekliendid
+2023-04-16,Euroopa,Rõivad,444.22,83.96,0.119,Väikesed ja keskmise suurusega ettevõtted
+2023-10-01,Euroopa,Rõivad,436.79,192.5,0.138,VIP-kliendid
+2023-03-06,USA,Rõivad,586.61,97.49,0.068,Jaekliendid
+2023-04-02,Euroopa,Rõivad,518.97,161.82,0.124,Jaekliendid
+2023-07-06,Euroopa,Rõivad,307.71,61.89,0.111,Väikesed ja keskmise suurusega ettevõtted
+2023-11-27,Euroopa,Rõivad,304.85,63.46,0.032,Jaekliendid
+2023-10-11,USA,Mööbel,2035.56,149.95,0.142,Väikesed ja keskmise suurusega ettevõtted
+2023-12-17,USA,Rõivad,736.7,117.59,0.125,Jaekliendid
+2023-12-10,Euroopa,Mööbel,3289.82,475.76,0.081,Jaekliendid
+2023-02-07,Euroopa,Tehnika,2193.92,315.62,0.053,Jaekliendid
+2023-02-28,Aasia,Kosmeetika,125.91,37.6,0.074,Jaekliendid
+2023-06-13,USA,Rõivad,218.03,128.87,0.02,Jaekliendid
+2023-11-02,USA,Mööbel,6921.46,650.23,0.206,Suurettevõtted
+2023-10-19,Aasia,Mööbel,2425.27,398.43,0.133,VIP-kliendid
+2023-11-26,Euroopa,Mööbel,744.49,173.17,0.0,Jaekliendid
+2023-06-22,Aasia,Rõivad,305.5,142.31,0.109,VIP-kliendid
+2023-04-17,USA,Mööbel,1866.0,286.97,0.107,Suurettevõtted
+2023-04-14,USA,Mööbel,1579.7,319.03,0.048,Jaekliendid
+2023-05-27,Aasia,Rõivad,141.11,34.72,0.048,Jaekliendid
+2023-02-20,Euroopa,Tehnika,1099.14,167.08,0.11,Väikesed ja keskmise suurusega ettevõtted
+2023-08-18,USA,Mööbel,2003.34,375.69,0.102,Jaekliendid
+2023-04-04,USA,Rõivad,297.73,94.89,0.048,Väikesed ja keskmise suurusega ettevõtted
+2023-03-02,USA,Rõivad,363.11,68.83,0.069,Väikesed ja keskmise suurusega ettevõtted
+2023-03-22,USA,Mööbel,5715.68,499.52,0.135,Suurettevõtted
+2023-05-29,Euroopa,Tehnika,1896.95,141.42,0.14,Väikesed ja keskmise suurusega ettevõtted
+2023-11-14,Aasia,Kosmeetika,281.9,110.99,0.073,Jaekliendid
+2023-02-11,Euroopa,Tehnika,2395.73,307.7,0.054,Jaekliendid
+2023-10-28,Aasia,Tehnika,1103.18,119.15,0.0,Jaekliendid
+2023-08-16,Aasia,Rõivad,471.37,166.76,0.122,Väikesed ja keskmise suurusega ettevõtted
+2023-04-30,USA,Mööbel,4274.39,1113.62,0.015,Jaekliendid
+2023-11-14,Euroopa,Tehnika,2412.81,207.12,0.112,Väikesed ja keskmise suurusega ettevõtted
+2023-10-29,Aasia,Tehnika,1596.18,146.3,0.165,Väikesed ja keskmise suurusega ettevõtted
+2023-10-29,Euroopa,Rõivad,192.87,-6.95,0.106,Jaekliendid
+2023-08-07,USA,Rõivad,340.58,100.16,0.05,Jaekliendid
+2023-04-13,Aasia,Rõivad,222.02,42.51,0.011,Jaekliendid
+2023-04-07,USA,Mööbel,5172.4,1105.37,0.071,Jaekliendid
+2023-08-25,USA,Tehnika,2463.25,80.81,0.157,VIP-kliendid
+2023-08-17,Euroopa,Mööbel,2991.15,642.45,0.005,Jaekliendid
+2023-12-10,USA,Tehnika,1914.01,302.05,0.018,Jaekliendid
+2023-12-23,Euroopa,Kosmeetika,494.01,222.34,0.125,Suurettevõtted
+2023-05-26,Aasia,Mööbel,6501.07,1280.65,0.076,Väikesed ja keskmise suurusega ettevõtted
+2023-01-25,USA,Rõivad,816.64,131.12,0.149,Suurettevõtted
+2023-11-08,Aasia,Rõivad,304.65,65.47,0.078,Jaekliendid
+2023-12-05,Euroopa,Tehnika,981.13,5.14,0.086,Väikesed ja keskmise suurusega ettevõtted
+2023-11-21,USA,Kosmeetika,173.33,83.28,0.043,Jaekliendid
+2023-07-24,Aasia,Kosmeetika,212.06,74.94,0.036,Jaekliendid
+2023-09-02,Aasia,Rõivad,237.31,125.3,0.161,Suurettevõtted
+2023-09-02,Euroopa,Tehnika,624.19,3.91,0.113,Jaekliendid
+2023-07-12,USA,Rõivad,239.8,24.17,0.11,Väikesed ja keskmise suurusega ettevõtted
+2023-05-31,Euroopa,Mööbel,1075.83,79.8,0.056,Jaekliendid
+2023-11-24,Euroopa,Kosmeetika,667.79,214.04,0.077,Väikesed ja keskmise suurusega ettevõtted
+2023-06-08,Euroopa,Tehnika,3797.6,133.49,0.159,Suurettevõtted
+2023-10-25,Euroopa,Rõivad,127.96,102.77,0.112,Jaekliendid
+2023-09-09,Euroopa,Tehnika,5214.5,286.13,0.148,Suurettevõtted
+2023-05-10,USA,Mööbel,2902.39,611.05,0.025,Jaekliendid
+2023-09-25,Aasia,Mööbel,983.47,143.38,0.026,Jaekliendid
+2023-12-18,Euroopa,Tehnika,4161.38,342.94,0.117,VIP-kliendid
+2023-01-06,Euroopa,Tehnika,7540.0,-249.98,0.215,Suurettevõtted
+2023-12-19,Aasia,Rõivad,290.23,70.26,0.096,Väikesed ja keskmise suurusega ettevõtted
+2023-12-11,USA,Mööbel,2874.61,263.76,0.098,Väikesed ja keskmise suurusega ettevõtted
+2023-10-21,USA,Tehnika,1663.47,11.37,0.102,Väikesed ja keskmise suurusega ettevõtted
+2023-03-31,Euroopa,Rõivad,179.49,52.87,0.134,VIP-kliendid
+2023-09-13,Euroopa,Mööbel,5263.13,916.13,0.081,Väikesed ja keskmise suurusega ettevõtted
+2023-09-09,USA,Rõivad,287.3,65.41,0.134,Väikesed ja keskmise suurusega ettevõtted
+2023-08-30,USA,Mööbel,2880.2,530.18,0.0,Jaekliendid
+2023-12-01,Aasia,Rõivad,234.83,117.99,0.082,Jaekliendid
+2023-08-21,Aasia,Mööbel,10899.4,1023.14,0.14,Suurettevõtted
+2023-04-19,Euroopa,Kosmeetika,200.89,85.81,0.043,Jaekliendid
+2023-01-05,Aasia,Tehnika,1177.31,169.1,0.096,Väikesed ja keskmise suurusega ettevõtted
+2023-08-22,Euroopa,Rõivad,791.7,244.03,0.106,Suurettevõtted
+2023-02-01,USA,Rõivad,849.71,168.28,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-11-22,Euroopa,Mööbel,8500.0,1197.45,0.082,Väikesed ja keskmise suurusega ettevõtted
+2023-12-05,Aasia,Tehnika,1094.34,249.39,0.063,Jaekliendid
+2023-01-21,Euroopa,Rõivad,142.07,43.67,0.102,Väikesed ja keskmise suurusega ettevõtted
+2023-09-26,Euroopa,Tehnika,2883.7,506.46,0.039,Jaekliendid
+2023-12-27,Aasia,Mööbel,5651.03,1240.87,0.036,Väikesed ja keskmise suurusega ettevõtted
+2023-02-21,USA,Kosmeetika,281.38,88.11,0.045,Jaekliendid
+2023-04-11,Euroopa,Rõivad,332.58,96.59,0.051,Jaekliendid
+2023-05-17,Euroopa,Rõivad,342.44,79.56,0.059,Jaekliendid
+2023-04-01,Euroopa,Tehnika,2486.75,92.36,0.136,Suurettevõtted
+2023-11-21,USA,Tehnika,1184.73,151.54,0.074,Jaekliendid
+2023-03-11,Aasia,Tehnika,2223.41,274.82,0.098,Väikesed ja keskmise suurusega ettevõtted
+2023-09-22,Euroopa,Mööbel,1174.89,268.38,0.017,Jaekliendid
+2023-08-31,Euroopa,Tehnika,5244.25,502.99,0.176,VIP-kliendid
+2023-08-06,Aasia,Mööbel,2978.87,326.19,0.164,Suurettevõtted
+2023-12-22,USA,Kosmeetika,172.37,100.52,0.058,Jaekliendid
+2023-02-22,Aasia,Tehnika,1658.65,136.06,0.138,Suurettevõtted
+2023-12-20,Euroopa,Kosmeetika,140.86,51.6,0.095,Väikesed ja keskmise suurusega ettevõtted
+2023-03-23,Euroopa,Mööbel,2768.44,432.04,0.025,Jaekliendid
+2023-12-23,USA,Rõivad,736.93,224.03,0.078,Jaekliendid
+2023-07-22,Aasia,Rõivad,997.25,277.38,0.108,Väikesed ja keskmise suurusega ettevõtted
+2023-01-27,Euroopa,Mööbel,3063.16,610.96,0.052,Väikesed ja keskmise suurusega ettevõtted
+2023-01-23,Euroopa,Rõivad,360.31,61.0,0.147,VIP-kliendid
+2023-11-04,Euroopa,Rõivad,122.55,16.9,0.138,Jaekliendid
+2023-07-30,USA,Rõivad,225.24,122.3,0.049,Jaekliendid
+2023-06-11,Aasia,Kosmeetika,143.07,57.57,0.013,Jaekliendid
+2023-05-05,Aasia,Tehnika,1244.49,137.29,0.077,Väikesed ja keskmise suurusega ettevõtted
+2023-06-28,USA,Tehnika,1911.37,221.18,0.084,Jaekliendid
+2023-06-27,Euroopa,Tehnika,5200.0,890.08,0.115,Väikesed ja keskmise suurusega ettevõtted
+2023-04-20,USA,Tehnika,1329.46,175.68,0.085,Jaekliendid
+2023-08-06,USA,Mööbel,5855.66,564.35,0.169,Suurettevõtted
+2023-06-27,USA,Kosmeetika,177.74,18.41,0.105,Väikesed ja keskmise suurusega ettevõtted
+2023-10-29,Aasia,Tehnika,1826.76,199.75,0.109,Väikesed ja keskmise suurusega ettevõtted
+2023-11-13,USA,Tehnika,1415.33,258.19,0.082,Jaekliendid
+2023-01-31,USA,Tehnika,1059.76,154.06,0.079,Jaekliendid
+2023-04-30,Euroopa,Rõivad,484.46,23.75,0.065,Jaekliendid
+2023-12-07,USA,Rõivad,236.89,80.75,0.004,Jaekliendid
+2023-04-23,USA,Tehnika,3283.41,208.28,0.068,VIP-kliendid
+2023-01-21,Aasia,Mööbel,12578.36,2106.1,0.061,Väikesed ja keskmise suurusega ettevõtted
+2023-11-02,Euroopa,Mööbel,1685.63,182.72,0.055,Väikesed ja keskmise suurusega ettevõtted
+2023-05-06,Euroopa,Kosmeetika,352.23,88.97,0.067,Jaekliendid
+2023-11-18,Euroopa,Tehnika,1953.74,179.48,0.111,Väikesed ja keskmise suurusega ettevõtted
+2023-09-17,USA,Tehnika,4165.35,583.59,0.088,Jaekliendid
+2023-09-02,Euroopa,Rõivad,334.62,150.69,0.061,Jaekliendid
+2023-09-05,Euroopa,Mööbel,4109.0,389.64,0.149,Suurettevõtted
+2023-06-18,Aasia,Kosmeetika,76.14,43.11,0.045,Väikesed ja keskmise suurusega ettevõtted
+2023-12-23,Euroopa,Kosmeetika,603.8,124.33,0.158,VIP-kliendid
+2023-04-06,Euroopa,Tehnika,1842.29,233.59,0.023,Jaekliendid
+2023-06-11,USA,Tehnika,1029.28,55.79,0.067,Jaekliendid
+2023-08-10,USA,Mööbel,2947.22,554.67,0.011,Jaekliendid
+2023-11-30,Euroopa,Tehnika,2717.46,137.04,0.158,Suurettevõtted
+2023-12-22,USA,Mööbel,4580.93,891.62,0.002,Jaekliendid
+2023-08-18,USA,Rõivad,633.26,175.1,0.074,Jaekliendid
+2023-09-02,Euroopa,Kosmeetika,253.33,54.46,0.086,Jaekliendid
+2023-02-25,USA,Tehnika,1359.23,348.54,0.0,Jaekliendid
+2023-07-16,Euroopa,Mööbel,6854.21,1285.92,0.073,Väikesed ja keskmise suurusega ettevõtted
+2023-11-08,USA,Tehnika,2817.14,172.46,0.112,Väikesed ja keskmise suurusega ettevõtted
+2023-11-01,Aasia,Tehnika,945.27,162.79,0.053,Jaekliendid
+2023-12-17,USA,Kosmeetika,222.96,137.55,0.081,Jaekliendid
+2023-11-11,Euroopa,Mööbel,1535.55,245.1,0.066,Jaekliendid
+2023-09-25,Aasia,Tehnika,2061.7,199.51,0.036,Jaekliendid
+2023-04-28,Euroopa,Mööbel,1253.7,245.72,0.086,Väikesed ja keskmise suurusega ettevõtted
+2023-08-05,Aasia,Rõivad,146.93,36.41,0.1,Jaekliendid
+2023-11-24,Euroopa,Tehnika,2191.5,294.5,0.191,Suurettevõtted
+2023-05-20,Aasia,Tehnika,3410.9,352.6,0.095,Suurettevõtted
+2023-07-03,USA,Tehnika,1130.62,283.9,0.006,Jaekliendid
+2023-11-09,Aasia,Rõivad,357.02,82.48,0.062,Jaekliendid
+2023-03-26,Euroopa,Rõivad,314.81,122.57,0.076,Jaekliendid
+2023-03-23,USA,Rõivad,319.45,116.21,0.031,Jaekliendid
+2023-05-05,Aasia,Kosmeetika,235.59,129.12,0.069,VIP-kliendid
+2023-08-22,Euroopa,Rõivad,740.27,246.48,0.054,Väikesed ja keskmise suurusega ettevõtted
+2023-05-13,USA,Mööbel,1602.38,256.84,0.062,Väikesed ja keskmise suurusega ettevõtted
+2023-04-28,Aasia,Kosmeetika,359.11,127.16,0.019,VIP-kliendid
+2023-11-19,Euroopa,Rõivad,428.04,33.51,0.165,Väikesed ja keskmise suurusega ettevõtted
+2023-05-25,USA,Mööbel,2588.31,413.19,0.064,Jaekliendid
+2023-04-03,Euroopa,Kosmeetika,128.98,-6.94,0.017,Jaekliendid
+2023-04-08,Aasia,Rõivad,81.6,32.34,0.026,Jaekliendid
+2023-10-29,Euroopa,Mööbel,1781.79,281.17,0.093,Jaekliendid
+2023-07-22,Aasia,Mööbel,4699.28,967.64,0.042,Väikesed ja keskmise suurusega ettevõtted
+2023-07-26,USA,Kosmeetika,954.22,372.79,0.14,Suurettevõtted
+2023-10-22,Euroopa,Kosmeetika,102.21,49.25,0.062,Jaekliendid
+2023-04-16,Aasia,Tehnika,1218.23,164.03,0.074,Jaekliendid
+2023-12-21,Euroopa,Tehnika,931.94,122.77,0.108,Väikesed ja keskmise suurusega ettevõtted
+2023-10-23,Aasia,Mööbel,4627.96,388.24,0.125,Suurettevõtted
+2023-12-12,USA,Mööbel,5512.16,676.14,0.088,Jaekliendid
+2023-10-16,Euroopa,Tehnika,1224.15,166.22,0.053,Jaekliendid
+2023-11-20,Euroopa,Mööbel,4818.83,628.37,0.125,Suurettevõtted
+2023-06-29,Euroopa,Rõivad,423.34,83.57,0.182,Suurettevõtted
+2023-12-13,Aasia,Mööbel,2647.32,448.9,0.071,Jaekliendid
+2023-09-11,Euroopa,Tehnika,1118.0,141.85,0.123,Väikesed ja keskmise suurusega ettevõtted
+2023-01-03,Euroopa,Rõivad,185.34,-3.09,0.111,Väikesed ja keskmise suurusega ettevõtted
+2023-01-26,Euroopa,Mööbel,5682.56,998.31,0.067,Väikesed ja keskmise suurusega ettevõtted
+2023-12-12,Aasia,Mööbel,1553.92,191.2,0.112,Jaekliendid
+2023-02-01,USA,Kosmeetika,404.21,252.67,0.043,Jaekliendid
+2023-05-29,Aasia,Tehnika,500.62,133.43,0.077,Jaekliendid
+2023-10-07,Aasia,Rõivad,187.74,40.77,0.063,Jaekliendid
+2023-04-17,USA,Kosmeetika,210.33,68.14,0.056,Väikesed ja keskmise suurusega ettevõtted
+2023-02-01,Euroopa,Tehnika,1422.91,209.27,0.039,Väikesed ja keskmise suurusega ettevõtted
+2023-03-27,USA,Tehnika,2854.56,428.32,0.109,VIP-kliendid
+2023-10-22,Euroopa,Tehnika,1224.56,121.49,0.125,Väikesed ja keskmise suurusega ettevõtted
+2023-11-20,Aasia,Mööbel,2712.38,671.49,0.015,Jaekliendid
+2023-11-29,USA,Tehnika,1910.2,65.19,0.162,Suurettevõtted
+2023-11-03,Euroopa,Tehnika,2831.4,489.73,0.047,Jaekliendid
+2023-12-19,Euroopa,Tehnika,2809.41,438.12,0.076,Jaekliendid
+2023-08-28,USA,Tehnika,869.72,73.53,0.069,Jaekliendid
+2023-12-26,Euroopa,Rõivad,528.89,62.01,0.116,Väikesed ja keskmise suurusega ettevõtted
+2023-06-20,USA,Mööbel,1830.41,363.7,0.052,Jaekliendid
+2023-11-25,USA,Kosmeetika,344.18,145.9,0.174,Suurettevõtted
+2023-12-01,USA,Rõivad,434.49,12.19,0.193,Suurettevõtted
+2023-07-05,Aasia,Mööbel,5105.54,702.33,0.103,VIP-kliendid
+2023-02-18,USA,Rõivad,325.06,166.01,0.057,Jaekliendid
+2023-12-16,USA,Kosmeetika,253.49,12.26,0.112,Jaekliendid
+2023-11-13,USA,Mööbel,6786.95,235.91,0.177,Suurettevõtted
+2023-03-16,Euroopa,Rõivad,143.06,-22.57,0.14,Väikesed ja keskmise suurusega ettevõtted
+2023-09-19,Euroopa,Mööbel,3669.21,578.51,0.088,Jaekliendid
+2023-11-11,USA,Tehnika,662.85,52.49,0.059,Jaekliendid
+2023-12-18,USA,Rõivad,159.76,28.93,0.205,Suurettevõtted
+2023-10-11,Aasia,Kosmeetika,508.3,136.09,0.072,Jaekliendid
+2023-10-04,Aasia,Tehnika,1143.32,213.39,0.115,Jaekliendid
+2023-01-24,Aasia,Tehnika,2128.6,207.04,0.087,Väikesed ja keskmise suurusega ettevõtted
+2023-08-14,Aasia,Rõivad,249.6,71.19,0.103,Suurettevõtted
+2023-09-14,Aasia,Mööbel,4435.43,612.33,0.123,Väikesed ja keskmise suurusega ettevõtted
+2023-05-21,USA,Tehnika,3460.31,530.05,0.1,Väikesed ja keskmise suurusega ettevõtted
+2023-06-17,USA,Tehnika,2716.0,367.96,0.095,Väikesed ja keskmise suurusega ettevõtted
+2023-01-11,Aasia,Kosmeetika,140.73,43.09,0.103,Väikesed ja keskmise suurusega ettevõtted
+2023-08-27,Euroopa,Rõivad,291.8,79.85,0.133,Väikesed ja keskmise suurusega ettevõtted
+2023-05-17,USA,Rõivad,154.96,44.17,0.089,Väikesed ja keskmise suurusega ettevõtted
+2023-11-29,Euroopa,Rõivad,635.73,191.76,0.173,Suurettevõtted
+2023-04-04,Aasia,Tehnika,1469.68,156.59,0.055,Väikesed ja keskmise suurusega ettevõtted
+2023-07-22,Aasia,Rõivad,519.56,163.51,0.166,Suurettevõtted
+2023-03-20,USA,Rõivad,430.94,63.94,0.081,Jaekliendid
+2023-04-14,USA,Mööbel,4357.75,837.87,0.073,Jaekliendid
+2023-12-23,Euroopa,Rõivad,314.0,85.05,0.043,Jaekliendid
+2023-04-24,USA,Rõivad,637.11,91.91,0.168,Suurettevõtted
+2023-09-11,Euroopa,Kosmeetika,650.0,192.6,0.076,Väikesed ja keskmise suurusega ettevõtted
+2023-06-25,USA,Rõivad,398.98,126.97,0.023,Väikesed ja keskmise suurusega ettevõtted
+2023-06-21,Euroopa,Tehnika,1523.14,74.56,0.125,VIP-kliendid
+2023-10-11,Euroopa,Tehnika,1225.66,72.59,0.109,Jaekliendid
+2023-01-11,USA,Tehnika,18664.23,1997.18,0.113,Suurettevõtted
+2023-12-24,USA,Tehnika,1272.98,79.58,0.126,Väikesed ja keskmise suurusega ettevõtted
+2023-04-07,Aasia,Mööbel,2192.4,629.34,0.015,Jaekliendid
+2023-01-09,USA,Mööbel,4236.83,814.38,0.103,Suurettevõtted
+2023-03-06,Aasia,Mööbel,4661.13,744.6,0.094,Väikesed ja keskmise suurusega ettevõtted
+2023-09-02,Aasia,Tehnika,1617.01,83.83,0.205,Suurettevõtted
+2023-10-24,Euroopa,Rõivad,156.68,93.75,0.089,Jaekliendid
+2023-04-14,Aasia,Tehnika,1106.68,65.76,0.111,Jaekliendid
+2023-06-21,USA,Rõivad,128.1,54.51,0.038,Jaekliendid
+2023-10-17,Aasia,Tehnika,1531.35,205.74,0.025,Jaekliendid
+2023-01-29,Euroopa,Tehnika,3095.19,69.52,0.13,Suurettevõtted
+2023-05-27,USA,Mööbel,2285.04,242.87,0.122,Suurettevõtted
+2023-12-11,Aasia,Tehnika,1479.47,166.11,0.112,Jaekliendid
+2023-02-06,Euroopa,Tehnika,6825.24,506.68,0.16,Suurettevõtted
+2023-06-05,Aasia,Rõivad,142.46,21.72,0.033,Jaekliendid
+2023-11-08,Euroopa,Kosmeetika,1053.33,255.85,0.128,Suurettevõtted
+2023-01-06,USA,Rõivad,508.36,116.26,0.175,Suurettevõtted
+2023-10-10,Aasia,Rõivad,368.51,87.46,0.123,Suurettevõtted
+2023-02-09,Euroopa,Mööbel,2608.95,278.82,0.112,VIP-kliendid
+2023-01-27,Euroopa,Tehnika,2061.65,278.89,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-04-05,Euroopa,Rõivad,307.32,79.81,0.142,Suurettevõtted
+2023-01-20,USA,Mööbel,3436.73,674.22,0.054,Väikesed ja keskmise suurusega ettevõtted
+2023-07-01,Euroopa,Mööbel,5754.96,627.32,0.145,Suurettevõtted
+2023-12-10,USA,Tehnika,2312.56,466.06,0.081,Jaekliendid
+2023-12-18,Aasia,Tehnika,1102.12,32.23,0.11,Väikesed ja keskmise suurusega ettevõtted
+2023-09-27,Euroopa,Rõivad,636.95,178.24,0.124,VIP-kliendid
+2023-03-12,USA,Tehnika,1277.61,110.99,0.134,Suurettevõtted
+2023-01-21,Euroopa,Tehnika,1071.15,141.25,0.0,Väikesed ja keskmise suurusega ettevõtted
+2023-04-13,Aasia,Tehnika,2413.14,233.46,0.063,Väikesed ja keskmise suurusega ettevõtted
+2023-10-09,Euroopa,Mööbel,4270.95,809.47,0.087,Väikesed ja keskmise suurusega ettevõtted
+2023-06-03,Aasia,Kosmeetika,151.79,83.36,0.105,Väikesed ja keskmise suurusega ettevõtted
+2023-03-15,Aasia,Mööbel,3191.1,680.74,0.0,Jaekliendid
+2023-12-25,USA,Rõivad,172.14,52.35,0.034,Jaekliendid
+2023-10-11,Aasia,Mööbel,2043.02,356.5,0.048,Jaekliendid
+2023-08-21,Aasia,Kosmeetika,397.61,36.46,0.134,Suurettevõtted
+2023-08-20,Aasia,Tehnika,1094.7,80.55,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-09-17,USA,Kosmeetika,415.08,118.15,0.111,VIP-kliendid
+2023-03-07,USA,Tehnika,1792.76,259.86,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-07-14,USA,Rõivad,621.51,258.25,0.094,Suurettevõtted
+2023-08-29,USA,Kosmeetika,375.49,144.92,0.044,Väikesed ja keskmise suurusega ettevõtted
+2023-12-08,Euroopa,Tehnika,462.19,63.74,0.125,Väikesed ja keskmise suurusega ettevõtted
+2023-10-18,Euroopa,Tehnika,848.01,162.73,0.028,Jaekliendid
+2023-01-11,Aasia,Rõivad,1200.6,109.48,0.217,Suurettevõtted
+2023-10-12,Aasia,Rõivad,146.72,50.32,0.109,Jaekliendid
+2023-09-01,Euroopa,Mööbel,6937.13,1227.17,0.123,Jaekliendid
+2023-02-13,Euroopa,Tehnika,1306.15,289.36,0.064,Jaekliendid
+2023-04-27,Euroopa,Mööbel,1802.07,315.69,0.059,Jaekliendid
+2023-07-28,Euroopa,Kosmeetika,290.7,46.35,0.118,VIP-kliendid
+2023-04-24,Euroopa,Tehnika,3156.69,503.17,0.05,Väikesed ja keskmise suurusega ettevõtted
+2023-12-12,Euroopa,Tehnika,1787.55,235.99,0.129,Jaekliendid
+2023-09-14,Euroopa,Kosmeetika,757.8,134.64,0.169,Suurettevõtted
+2023-05-04,Aasia,Tehnika,770.15,1.83,0.11,Väikesed ja keskmise suurusega ettevõtted
+2023-10-07,USA,Kosmeetika,277.04,13.48,0.061,Jaekliendid
+2023-10-01,Euroopa,Tehnika,4347.5,485.16,0.119,Väikesed ja keskmise suurusega ettevõtted
+2023-12-08,Euroopa,Mööbel,2886.98,248.52,0.12,Väikesed ja keskmise suurusega ettevõtted
+2023-10-30,Euroopa,Kosmeetika,163.26,11.73,0.101,VIP-kliendid
+2023-07-28,Euroopa,Tehnika,640.97,41.76,0.105,Jaekliendid
+2023-05-17,USA,Mööbel,3088.62,578.16,0.025,Väikesed ja keskmise suurusega ettevõtted
+2023-10-03,USA,Tehnika,4219.13,522.37,0.084,Väikesed ja keskmise suurusega ettevõtted
+2023-05-25,Euroopa,Kosmeetika,1258.37,501.3,0.171,Suurettevõtted
+2023-02-06,USA,Tehnika,2930.85,467.24,0.05,Jaekliendid
+2023-05-23,USA,Rõivad,643.76,75.54,0.081,Jaekliendid
+2023-06-30,USA,Tehnika,6061.51,643.89,0.09,Väikesed ja keskmise suurusega ettevõtted
+2023-12-09,Euroopa,Mööbel,13576.62,1775.75,0.086,Väikesed ja keskmise suurusega ettevõtted
+2023-11-09,USA,Mööbel,5022.21,754.64,0.139,Väikesed ja keskmise suurusega ettevõtted
+2023-09-11,USA,Rõivad,738.72,252.72,0.071,Väikesed ja keskmise suurusega ettevõtted
+2023-02-16,Euroopa,Rõivad,279.92,81.06,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-10-08,USA,Rõivad,219.98,118.76,0.087,Väikesed ja keskmise suurusega ettevõtted
+2023-09-22,Aasia,Tehnika,1737.86,303.9,0.044,Jaekliendid
+2023-11-07,USA,Tehnika,850.32,47.8,0.147,Väikesed ja keskmise suurusega ettevõtted
+2023-08-29,USA,Rõivad,237.44,44.95,0.059,Jaekliendid
+2023-11-01,USA,Kosmeetika,166.68,27.13,0.117,VIP-kliendid
+2023-03-06,Aasia,Tehnika,623.94,61.2,0.11,Jaekliendid
+2023-11-22,Euroopa,Mööbel,1427.51,316.73,0.0,Jaekliendid
+2023-03-08,USA,Mööbel,7826.03,675.47,0.18,Suurettevõtted
+2023-10-06,USA,Kosmeetika,487.65,164.59,0.009,Jaekliendid
+2023-09-02,Euroopa,Rõivad,493.02,179.96,0.08,Jaekliendid
+2023-08-19,USA,Rõivad,686.68,248.79,0.055,Jaekliendid
+2023-06-11,Euroopa,Tehnika,1227.66,160.15,0.078,Väikesed ja keskmise suurusega ettevõtted
+2023-01-01,Aasia,Kosmeetika,468.41,142.15,0.098,Väikesed ja keskmise suurusega ettevõtted
+2023-05-13,Euroopa,Rõivad,206.04,52.9,0.095,Väikesed ja keskmise suurusega ettevõtted
+2023-05-13,Euroopa,Rõivad,254.83,1.07,0.087,Väikesed ja keskmise suurusega ettevõtted
+2023-04-02,Euroopa,Rõivad,217.22,34.73,0.089,Väikesed ja keskmise suurusega ettevõtted
+2023-11-07,USA,Tehnika,1165.83,205.21,0.109,Jaekliendid
+2023-07-03,Euroopa,Kosmeetika,286.95,139.83,0.061,Väikesed ja keskmise suurusega ettevõtted
+2023-02-21,Euroopa,Rõivad,305.74,6.47,0.166,Suurettevõtted
+2023-12-19,Euroopa,Rõivad,246.26,8.0,0.147,VIP-kliendid
+2023-02-13,USA,Mööbel,2139.49,217.0,0.11,Suurettevõtted
+2023-03-09,Aasia,Kosmeetika,130.85,-20.56,0.092,Väikesed ja keskmise suurusega ettevõtted
+2023-09-05,Aasia,Rõivad,1100.16,300.86,0.178,Suurettevõtted
+2023-06-04,USA,Kosmeetika,685.98,255.8,0.124,Suurettevõtted
+2023-07-10,Aasia,Tehnika,2129.41,228.52,0.065,Jaekliendid
+2023-07-24,Euroopa,Tehnika,1507.93,184.13,0.056,Jaekliendid
+2023-10-20,Euroopa,Mööbel,1193.9,88.55,0.079,Väikesed ja keskmise suurusega ettevõtted
+2023-11-21,USA,Tehnika,1009.85,-10.59,0.09,Jaekliendid
+2023-01-26,Euroopa,Kosmeetika,306.69,94.62,0.057,Jaekliendid
+2023-08-05,Euroopa,Mööbel,2906.31,209.81,0.142,Suurettevõtted
+2023-01-25,Euroopa,Mööbel,3431.81,735.18,0.056,Väikesed ja keskmise suurusega ettevõtted
+2023-01-13,USA,Rõivad,721.63,249.15,0.065,Väikesed ja keskmise suurusega ettevõtted
+2023-09-06,Euroopa,Kosmeetika,670.18,208.37,0.184,Suurettevõtted
+2023-04-28,Aasia,Mööbel,2913.34,755.69,0.018,Jaekliendid
+2023-04-25,Aasia,Kosmeetika,598.0,274.85,0.081,Väikesed ja keskmise suurusega ettevõtted
+2023-07-21,Euroopa,Mööbel,5376.36,1089.69,0.024,Jaekliendid
+2023-01-05,Aasia,Mööbel,1634.87,136.2,0.131,Suurettevõtted
+2023-04-07,USA,Tehnika,4058.04,794.53,0.012,Jaekliendid
+2023-08-11,USA,Tehnika,2835.97,404.33,0.056,Jaekliendid
+2023-04-17,Aasia,Rõivad,245.09,84.24,0.039,Jaekliendid
+2023-04-13,Aasia,Tehnika,1080.13,120.1,0.114,Väikesed ja keskmise suurusega ettevõtted
+2023-08-22,Aasia,Rõivad,374.97,73.7,0.114,Väikesed ja keskmise suurusega ettevõtted
+2023-12-12,Euroopa,Mööbel,5675.7,879.59,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-09-18,Aasia,Mööbel,4390.61,884.33,0.13,Väikesed ja keskmise suurusega ettevõtted
+2023-03-28,Aasia,Kosmeetika,456.56,224.13,0.142,Suurettevõtted
+2023-10-02,Euroopa,Rõivad,219.4,78.33,0.214,Suurettevõtted
+2023-06-03,Euroopa,Kosmeetika,236.22,147.8,0.034,Jaekliendid
+2023-04-27,USA,Rõivad,353.88,174.61,0.119,Väikesed ja keskmise suurusega ettevõtted
+2023-12-31,Aasia,Rõivad,90.25,-15.27,0.141,Väikesed ja keskmise suurusega ettevõtted
+2023-12-02,USA,Tehnika,1195.09,87.77,0.127,VIP-kliendid
+2023-01-08,Aasia,Kosmeetika,169.12,-13.04,0.127,Suurettevõtted
+2023-05-17,Aasia,Kosmeetika,515.03,131.26,0.186,Suurettevõtted
+2023-05-13,Aasia,Kosmeetika,160.78,101.57,0.089,Väikesed ja keskmise suurusega ettevõtted
+2023-12-22,USA,Mööbel,895.83,166.53,0.056,Väikesed ja keskmise suurusega ettevõtted
+2023-01-12,USA,Kosmeetika,221.63,79.73,0.109,Suurettevõtted
+2023-05-31,Aasia,Tehnika,2170.93,255.12,0.118,Väikesed ja keskmise suurusega ettevõtted
+2023-05-07,USA,Tehnika,1837.79,235.59,0.128,Jaekliendid
+2023-12-07,USA,Rõivad,369.13,57.15,0.135,VIP-kliendid
+2023-08-29,Euroopa,Mööbel,2893.09,695.97,0.069,Väikesed ja keskmise suurusega ettevõtted
+2023-05-16,Euroopa,Tehnika,3236.23,618.8,0.066,Väikesed ja keskmise suurusega ettevõtted
+2023-12-13,Aasia,Rõivad,351.98,73.99,0.117,VIP-kliendid
+2023-04-30,USA,Mööbel,3140.11,363.05,0.054,Jaekliendid
+2023-02-26,Euroopa,Tehnika,2648.56,318.98,0.084,Väikesed ja keskmise suurusega ettevõtted
+2023-06-01,USA,Tehnika,1426.55,213.32,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-06-27,Aasia,Rõivad,241.41,88.22,0.171,Suurettevõtted
+2023-11-06,USA,Kosmeetika,460.4,107.27,0.173,Suurettevõtted
+2023-08-16,Euroopa,Tehnika,2003.09,202.34,0.083,Jaekliendid
+2023-01-30,Euroopa,Tehnika,4123.15,218.48,0.201,Suurettevõtted
+2023-12-27,Aasia,Rõivad,149.33,0.35,0.159,Jaekliendid
+2023-11-04,Euroopa,Mööbel,1621.11,291.73,0.053,Jaekliendid
+2023-05-18,USA,Mööbel,2760.36,457.63,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-06-11,USA,Rõivad,469.7,155.18,0.015,Jaekliendid
+2023-03-12,Aasia,Tehnika,732.79,174.7,0.088,Jaekliendid
+2023-12-15,USA,Tehnika,1200.87,81.13,0.055,Jaekliendid
+2023-11-18,USA,Kosmeetika,228.79,77.27,0.105,VIP-kliendid
+2023-04-13,Euroopa,Rõivad,657.75,212.83,0.102,Väikesed ja keskmise suurusega ettevõtted
+2023-03-24,Aasia,Rõivad,682.64,120.74,0.16,Suurettevõtted
+2023-08-15,USA,Mööbel,8475.69,1387.25,0.109,VIP-kliendid
+2023-12-13,Euroopa,Tehnika,4715.24,312.22,0.087,Väikesed ja keskmise suurusega ettevõtted
+2023-10-04,Aasia,Tehnika,1661.97,333.75,0.015,Jaekliendid
+2023-11-11,Euroopa,Kosmeetika,273.84,125.04,0.014,Jaekliendid
+2023-03-27,Euroopa,Mööbel,1414.21,175.15,0.092,Jaekliendid
+2023-08-07,Euroopa,Rõivad,295.89,65.96,0.102,Jaekliendid
+2023-02-12,USA,Kosmeetika,358.97,148.32,0.116,VIP-kliendid
+2023-03-13,USA,Tehnika,4534.55,85.9,0.133,Väikesed ja keskmise suurusega ettevõtted
+2023-06-26,USA,Kosmeetika,181.12,69.17,0.181,VIP-kliendid
+2023-05-31,USA,Tehnika,3452.49,407.0,0.098,Jaekliendid
+2023-09-28,USA,Rõivad,352.47,-5.17,0.133,Jaekliendid
+2023-05-25,USA,Mööbel,6528.68,1019.18,0.143,Suurettevõtted
+2023-04-28,Euroopa,Rõivad,275.96,-11.53,0.074,Jaekliendid
+2023-09-21,USA,Tehnika,1427.68,182.14,0.13,Väikesed ja keskmise suurusega ettevõtted
+2023-06-26,USA,Kosmeetika,133.86,-5.57,0.041,Jaekliendid
+2023-10-29,Euroopa,Tehnika,5200.0,473.39,0.091,Väikesed ja keskmise suurusega ettevõtted
+2023-06-20,Aasia,Mööbel,5288.13,347.28,0.124,Suurettevõtted
+2023-01-15,USA,Kosmeetika,530.24,81.74,0.085,Väikesed ja keskmise suurusega ettevõtted
+2023-07-12,Euroopa,Mööbel,2867.31,630.34,0.003,Jaekliendid
+2023-06-28,USA,Mööbel,3997.89,618.1,0.095,Väikesed ja keskmise suurusega ettevõtted
+2023-05-24,USA,Tehnika,1533.4,121.89,0.194,Suurettevõtted
+2023-06-20,Euroopa,Kosmeetika,446.57,137.64,0.078,Jaekliendid
+2023-12-16,USA,Tehnika,7966.26,149.27,0.24,Suurettevõtted
+2023-09-11,USA,Rõivad,425.71,175.52,0.128,Jaekliendid
+2023-01-27,USA,Mööbel,3608.98,576.07,0.072,Jaekliendid
+2023-09-17,Euroopa,Rõivad,1559.55,310.18,0.117,Suurettevõtted
+2023-11-19,Euroopa,Kosmeetika,114.45,46.06,0.155,Suurettevõtted
+2023-06-01,Euroopa,Tehnika,2712.65,263.15,0.092,Jaekliendid
+2023-10-12,Euroopa,Kosmeetika,432.82,76.31,0.073,Väikesed ja keskmise suurusega ettevõtted
+2023-09-09,Aasia,Rõivad,238.18,43.01,0.118,Jaekliendid
+2023-07-16,Aasia,Mööbel,1786.86,336.44,0.0,Jaekliendid
+2023-10-13,Aasia,Mööbel,2317.3,327.11,0.106,Jaekliendid
+2023-05-28,USA,Mööbel,2581.58,589.54,0.016,Jaekliendid
+2023-05-17,Euroopa,Mööbel,8806.78,1067.86,0.139,Suurettevõtted
+2023-02-11,Euroopa,Tehnika,2123.65,138.15,0.109,Jaekliendid
+2023-04-30,Euroopa,Tehnika,1609.45,145.0,0.12,VIP-kliendid
+2023-10-29,USA,Mööbel,4336.83,624.91,0.074,Jaekliendid
+2023-12-29,Euroopa,Tehnika,2606.88,472.63,0.053,Jaekliendid
+2023-10-07,Aasia,Kosmeetika,196.43,132.41,0.037,Jaekliendid
+2023-07-21,USA,Mööbel,4298.81,487.28,0.152,Suurettevõtted
+2023-10-09,Euroopa,Tehnika,1278.91,123.87,0.078,Väikesed ja keskmise suurusega ettevõtted
+2023-09-28,Euroopa,Kosmeetika,195.66,84.49,0.077,Jaekliendid
+2023-01-31,Euroopa,Rõivad,203.46,-35.11,0.073,Jaekliendid
+2023-11-03,Euroopa,Kosmeetika,296.26,92.02,0.142,Suurettevõtted
+2023-07-16,USA,Mööbel,3210.65,452.61,0.063,Jaekliendid
+2023-09-28,USA,Tehnika,1777.47,257.98,0.076,Väikesed ja keskmise suurusega ettevõtted
+2023-09-01,Aasia,Mööbel,2551.4,352.14,0.153,Suurettevõtted
+2023-01-04,USA,Kosmeetika,72.85,5.92,0.039,Väikesed ja keskmise suurusega ettevõtted
+2023-04-15,USA,Kosmeetika,404.42,247.32,0.09,Väikesed ja keskmise suurusega ettevõtted
+2023-12-18,Euroopa,Rõivad,369.83,97.85,0.078,Jaekliendid
+2023-06-30,Euroopa,Tehnika,2481.53,370.97,0.098,Jaekliendid
+2023-12-30,Euroopa,Rõivad,765.0,220.75,0.111,Jaekliendid
+2023-08-24,Aasia,Tehnika,3374.51,307.59,0.075,VIP-kliendid
+2023-09-25,Euroopa,Mööbel,2434.18,479.67,0.026,Jaekliendid
+2023-03-10,Aasia,Rõivad,150.64,150.64,0.052,Jaekliendid
+2023-04-06,Aasia,Rõivad,317.6,171.77,0.039,Jaekliendid
+2023-07-31,Euroopa,Tehnika,4261.51,114.03,0.222,Suurettevõtted
+2023-10-26,Euroopa,Rõivad,767.59,269.43,0.109,Väikesed ja keskmise suurusega ettevõtted
+2023-10-05,USA,Tehnika,995.74,80.64,0.087,Jaekliendid
+2023-12-01,Euroopa,Tehnika,1558.91,188.55,0.125,Jaekliendid
+2023-11-08,Aasia,Tehnika,2525.18,315.89,0.107,Jaekliendid
+2023-01-08,USA,Rõivad,569.81,197.24,0.084,Väikesed ja keskmise suurusega ettevõtted
+2023-05-13,Euroopa,Tehnika,6240.0,652.79,0.093,VIP-kliendid
+2023-05-06,Euroopa,Kosmeetika,304.91,98.44,0.006,Jaekliendid
+2023-06-14,Euroopa,Rõivad,451.14,156.58,0.088,Väikesed ja keskmise suurusega ettevõtted
+2023-12-12,USA,Rõivad,664.69,164.22,0.101,Väikesed ja keskmise suurusega ettevõtted
+2023-10-28,USA,Mööbel,3584.01,539.58,0.092,Suurettevõtted
+2023-01-11,Aasia,Rõivad,141.92,6.99,0.118,Väikesed ja keskmise suurusega ettevõtted
+2023-11-26,USA,Tehnika,4505.68,470.81,0.059,Väikesed ja keskmise suurusega ettevõtted
+2023-12-04,Euroopa,Tehnika,1982.16,271.72,0.133,Jaekliendid
+2023-10-11,Euroopa,Tehnika,1065.12,91.47,0.111,Väikesed ja keskmise suurusega ettevõtted
+2023-10-12,USA,Tehnika,1286.14,210.14,0.079,Jaekliendid
+2023-01-16,Aasia,Rõivad,255.47,-18.61,0.158,Suurettevõtted
+2023-11-02,USA,Kosmeetika,269.7,126.33,0.119,Väikesed ja keskmise suurusega ettevõtted
+2023-05-07,Euroopa,Tehnika,897.72,19.59,0.075,Jaekliendid
+2023-08-31,Euroopa,Tehnika,1935.06,74.89,0.123,Väikesed ja keskmise suurusega ettevõtted
+2023-01-04,Euroopa,Tehnika,4420.0,735.74,0.075,Jaekliendid
+2023-04-28,USA,Kosmeetika,188.84,77.93,0.053,Suurettevõtted
+2023-09-27,USA,Tehnika,1391.05,207.61,0.068,Väikesed ja keskmise suurusega ettevõtted
+2023-02-03,Aasia,Rõivad,240.13,17.9,0.12,Väikesed ja keskmise suurusega ettevõtted
+2023-05-10,USA,Mööbel,3801.66,732.72,0.042,Jaekliendid
+2023-03-08,USA,Mööbel,5328.13,1013.89,0.066,Väikesed ja keskmise suurusega ettevõtted
+2023-11-15,Aasia,Tehnika,1379.16,115.24,0.111,Väikesed ja keskmise suurusega ettevõtted
+2023-11-14,USA,Mööbel,5409.09,1029.95,0.015,Jaekliendid
+2023-01-22,Aasia,Rõivad,254.12,31.46,0.066,Väikesed ja keskmise suurusega ettevõtted
+2023-03-23,Euroopa,Tehnika,1244.09,29.08,0.1,Väikesed ja keskmise suurusega ettevõtted
+2023-11-29,Aasia,Tehnika,3796.35,41.26,0.163,VIP-kliendid
+2023-11-16,Aasia,Kosmeetika,170.57,39.87,0.124,Jaekliendid
+2023-11-16,USA,Tehnika,6385.11,352.1,0.2,Suurettevõtted
+2023-07-05,USA,Tehnika,934.42,67.22,0.069,Väikesed ja keskmise suurusega ettevõtted
+2023-05-17,Aasia,Tehnika,1283.71,59.19,0.088,Jaekliendid
+2023-01-22,Euroopa,Rõivad,379.26,91.88,0.136,Suurettevõtted
+2023-12-01,Euroopa,Tehnika,1032.74,133.36,0.09,VIP-kliendid
+2023-12-11,Aasia,Mööbel,2275.36,407.64,0.057,Jaekliendid
+2023-02-22,Euroopa,Tehnika,2278.77,311.25,0.061,Väikesed ja keskmise suurusega ettevõtted
+2023-12-16,USA,Mööbel,4741.45,707.64,0.09,Väikesed ja keskmise suurusega ettevõtted
+2023-03-21,Euroopa,Rõivad,228.79,38.48,0.063,Jaekliendid
+2023-08-03,USA,Rõivad,544.71,109.79,0.17,Suurettevõtted
+2023-01-03,Aasia,Rõivad,221.89,95.99,0.074,Jaekliendid
+2023-11-23,Euroopa,Rõivad,198.23,31.76,0.104,Väikesed ja keskmise suurusega ettevõtted
+2023-01-09,Euroopa,Kosmeetika,250.56,167.62,0.072,Väikesed ja keskmise suurusega ettevõtted
+2023-11-01,USA,Mööbel,2724.15,335.28,0.073,Väikesed ja keskmise suurusega ettevõtted
+2023-11-20,Aasia,Mööbel,3609.86,487.84,0.085,Jaekliendid
+2023-11-28,USA,Rõivad,305.98,58.47,0.093,Jaekliendid
+2023-02-12,USA,Tehnika,1442.7,181.57,0.078,Jaekliendid
+2023-10-07,Euroopa,Tehnika,1183.42,103.67,0.219,Suurettevõtted
+2023-12-20,Euroopa,Tehnika,2601.84,202.38,0.131,Jaekliendid
+2023-04-17,Euroopa,Tehnika,4740.14,775.45,0.118,Suurettevõtted
+2023-02-20,Aasia,Kosmeetika,68.06,30.67,0.0,Jaekliendid
+2023-05-20,USA,Tehnika,2287.49,37.03,0.116,Väikesed ja keskmise suurusega ettevõtted
+2023-03-20,Euroopa,Kosmeetika,349.5,180.54,0.088,VIP-kliendid
+2023-10-14,Euroopa,Mööbel,1695.55,340.26,0.104,Jaekliendid
+2023-08-04,Euroopa,Mööbel,3462.61,621.22,0.0,Jaekliendid
+2023-06-24,Aasia,Rõivad,703.8,288.91,0.025,Jaekliendid
+2023-12-04,Euroopa,Kosmeetika,136.19,-12.65,0.119,Jaekliendid
+2023-02-08,USA,Rõivad,767.8,211.06,0.143,Suurettevõtted
+2023-07-31,Aasia,Kosmeetika,57.81,-42.17,0.071,Jaekliendid
+2023-03-13,Euroopa,Tehnika,2472.72,291.64,0.076,Väikesed ja keskmise suurusega ettevõtted
+2023-08-01,Euroopa,Tehnika,2176.64,349.56,0.064,Jaekliendid
+2023-07-31,USA,Kosmeetika,313.68,126.23,0.065,Väikesed ja keskmise suurusega ettevõtted
+2023-04-30,USA,Mööbel,1550.66,314.83,0.018,Jaekliendid
+2023-08-30,Aasia,Rõivad,598.0,204.44,0.047,Jaekliendid
+2023-07-28,USA,Rõivad,288.32,148.81,0.078,Väikesed ja keskmise suurusega ettevõtted
+2023-08-08,Euroopa,Rõivad,330.34,-10.23,0.074,Jaekliendid
+2023-09-23,Euroopa,Kosmeetika,569.3,248.88,0.06,Väikesed ja keskmise suurusega ettevõtted
+2023-10-07,Aasia,Kosmeetika,354.79,-21.0,0.057,Jaekliendid
+2023-10-24,Euroopa,Mööbel,4145.72,599.28,0.142,Suurettevõtted
+2023-02-14,Aasia,Kosmeetika,484.77,122.39,0.045,VIP-kliendid
+2023-03-09,USA,Tehnika,655.77,-33.6,0.132,Väikesed ja keskmise suurusega ettevõtted
+2023-12-28,Euroopa,Rõivad,271.64,52.06,0.057,Jaekliendid
+2023-01-22,Aasia,Rõivad,87.34,78.01,0.146,Väikesed ja keskmise suurusega ettevõtted
+2023-08-21,USA,Tehnika,966.82,59.14,0.123,Väikesed ja keskmise suurusega ettevõtted
+2023-02-15,Aasia,Tehnika,1690.41,240.83,0.071,Jaekliendid
+2023-02-03,Aasia,Rõivad,191.74,53.81,0.026,Jaekliendid
+2023-09-16,Euroopa,Rõivad,337.7,103.54,0.038,Väikesed ja keskmise suurusega ettevõtted
+2023-09-19,Aasia,Tehnika,880.72,46.89,0.071,Jaekliendid
+2023-10-11,Euroopa,Tehnika,4024.01,279.16,0.099,Väikesed ja keskmise suurusega ettevõtted
+2023-10-27,Euroopa,Tehnika,2392.3,400.44,0.037,Väikesed ja keskmise suurusega ettevõtted
+2023-12-04,Aasia,Tehnika,1445.21,255.72,0.06,Jaekliendid
+2023-02-14,USA,Mööbel,6403.49,801.04,0.11,Suurettevõtted
+2023-02-10,Aasia,Rõivad,472.49,81.6,0.128,Suurettevõtted
+2023-11-12,USA,Tehnika,2445.29,114.63,0.161,Suurettevõtted
+2023-01-27,Euroopa,Tehnika,1170.72,118.81,0.018,Jaekliendid
+2023-12-29,Euroopa,Kosmeetika,198.56,67.45,0.12,Suurettevõtted
+2023-08-19,Aasia,Kosmeetika,315.13,169.98,0.023,Jaekliendid
+2023-10-26,Euroopa,Rõivad,498.7,125.63,0.108,Väikesed ja keskmise suurusega ettevõtted
+2023-12-25,Aasia,Tehnika,2523.28,182.95,0.168,Suurettevõtted
+2023-07-23,USA,Tehnika,1158.53,97.63,0.087,Jaekliendid
+2023-11-18,Euroopa,Tehnika,1651.61,207.26,0.157,Väikesed ja keskmise suurusega ettevõtted
+2023-02-18,Aasia,Rõivad,64.98,38.4,0.065,Jaekliendid
+2023-10-05,USA,Rõivad,509.36,105.68,0.184,Suurettevõtted
+2023-10-30,Aasia,Tehnika,1324.92,235.3,0.086,Jaekliendid
+2023-07-17,Euroopa,Rõivad,328.24,73.31,0.052,Jaekliendid
+2023-07-15,Euroopa,Mööbel,4108.46,585.66,0.042,Väikesed ja keskmise suurusega ettevõtted
+2023-11-23,USA,Mööbel,1327.99,314.51,0.032,Jaekliendid
+2023-10-23,Euroopa,Mööbel,3428.5,677.88,0.042,Jaekliendid
+2023-04-21,Aasia,Kosmeetika,503.9,137.61,0.019,Jaekliendid
+2023-11-23,Euroopa,Tehnika,1705.18,120.15,0.104,Väikesed ja keskmise suurusega ettevõtted
+2023-05-07,Euroopa,Tehnika,1342.01,246.68,0.046,Jaekliendid
+2023-02-19,Aasia,Tehnika,1641.96,358.83,0.044,Jaekliendid
+2023-10-25,USA,Mööbel,3290.06,666.96,0.069,Jaekliendid
+2023-01-24,Aasia,Tehnika,2034.15,167.65,0.177,Suurettevõtted
+2023-04-17,Euroopa,Tehnika,1348.52,154.69,0.089,Väikesed ja keskmise suurusega ettevõtted
+2023-03-26,Aasia,Tehnika,1785.79,253.39,0.047,Väikesed ja keskmise suurusega ettevõtted
+2023-01-04,Aasia,Rõivad,423.63,129.29,0.083,Jaekliendid
+2023-06-10,Euroopa,Tehnika,1930.72,217.04,0.097,Jaekliendid
+2023-04-07,Euroopa,Rõivad,285.03,125.78,0.134,Suurettevõtted
+2023-07-25,USA,Tehnika,3820.17,105.66,0.149,Suurettevõtted
+2023-02-12,Aasia,Kosmeetika,152.61,90.48,0.074,Jaekliendid
+2023-09-28,USA,Mööbel,1491.74,282.37,0.115,Väikesed ja keskmise suurusega ettevõtted
+2023-05-11,USA,Tehnika,3265.54,131.28,0.145,Suurettevõtted
+2023-11-22,USA,Tehnika,2289.44,302.07,0.056,Väikesed ja keskmise suurusega ettevõtted
+2023-12-19,USA,Tehnika,1241.42,72.21,0.182,Suurettevõtted
+2023-10-30,USA,Rõivad,436.48,186.11,0.101,VIP-kliendid
+2023-11-27,USA,Tehnika,1574.16,29.95,0.169,VIP-kliendid
+2023-10-20,Euroopa,Tehnika,2223.68,-82.94,0.227,Suurettevõtted
+2023-09-29,Euroopa,Kosmeetika,232.37,3.69,0.075,Jaekliendid
+2023-12-08,Aasia,Tehnika,733.98,38.86,0.149,Jaekliendid
+2023-11-17,Aasia,Kosmeetika,532.68,133.46,0.116,VIP-kliendid
+2023-03-19,Aasia,Tehnika,2935.83,165.16,0.199,Suurettevõtted
+2023-05-11,Euroopa,Kosmeetika,203.98,77.67,0.125,VIP-kliendid
