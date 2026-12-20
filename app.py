@@ -1,5 +1,7 @@
 import hashlib
-from datetime import datetime, date
+from datetime import datetime
+from importlib.metadata import version
+import time
 from io import BytesIO
 
 import pandas as pd
@@ -12,7 +14,7 @@ st.set_page_config(page_title="Global Sales Commander", page_icon="🌍", layout
 
 DEFAULT_SOURCE_URL = (
     "https://raw.githubusercontent.com/Jaaktoom-alt/"
-    "global-sales-commander/main/muugiandmed_capstone.csv"
+    "global-sales-commander/data/muugiandmed_capstone.csv"
 )
 REQUIRED_COLUMNS = [
     "Kuupäev", "Piirkond", "Tootekategooria", "Müügisumma",
@@ -26,6 +28,13 @@ st.markdown("""
   background: rgba(120,120,120,.07);
   border: 1px solid rgba(120,120,120,.14);
   padding: 14px 16px; border-radius: 12px;
+}
+[data-testid="stMetricValue"] {font-size: clamp(1.05rem, 2.5vw, 2rem);}
+[data-testid="stMetricValue"] > div, [data-testid="stMetricLabel"] p {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    overflow: visible !important;
+    text-overflow: clip !important;
 }
 </style>
 """, unsafe_allow_html=True)
@@ -44,11 +53,15 @@ def parse_csv(raw: bytes) -> pd.DataFrame:
         raise ValueError("Kuupäeva veerus leidub vigaseid või puuduvaid väärtusi.")
     if data[["Müügisumma", "Kasum", "Allahindlus"]].isna().any().any():
         raise ValueError("Arvulistes veergudes leidub vigaseid või puuduvaid väärtusi.")
+    if data.empty:
+        raise ValueError("CSV-andmeallikas ei sisalda ühtegi müügikirjet.")
     return data
 
 
 def fetch_source(url: str):
-    response = requests.get(url, timeout=25, headers={"Cache-Control": "no-cache"})
+    # Vähenda GitHub Raw vahesalvestuse mõju; tegelik allikaaress jääb harupõhiseks.
+    params = {"_check": time.time_ns()} if url.startswith("https://raw.githubusercontent.com/") else None
+    response = requests.get(url, timeout=25, headers={"Cache-Control": "no-cache"}, params=params)
     response.raise_for_status()
     raw = response.content
     digest = hashlib.sha256(raw).hexdigest()
@@ -75,26 +88,78 @@ if "last_row_count" not in st.session_state:
     st.session_state.last_row_count = 0
 
 # Andmeallika kontroll toimub aktiivse seansi ajal iga 15 sekundi järel.
+def refresh_snapshot():
+    fresh_data, fresh_hash = fetch_source(st.session_state.source_url)
+    changed = fresh_hash != st.session_state.source_hash
+    st.session_state.data_snapshot = fresh_data
+    st.session_state.source_hash = fresh_hash
+    st.session_state.last_success = datetime.now().astimezone()
+    st.session_state.last_row_count = len(fresh_data)
+    st.session_state.source_error = None
+    return changed
+
+
 @st.fragment(run_every="15s")
 def automatic_source_check():
+    changed = False
     try:
-        fresh_data, fresh_hash = fetch_source(st.session_state.source_url)
-        if fresh_hash != st.session_state.source_hash:
-            st.session_state.data_snapshot = fresh_data
-            st.session_state.source_hash = fresh_hash
-            st.session_state.last_success = datetime.now().astimezone()
-            st.session_state.last_row_count = len(fresh_data)
-            st.session_state.source_error = None
-            st.rerun()
+        changed = refresh_snapshot()
     except Exception as exc:
         st.session_state.source_error = str(exc)
+    if changed:
+        st.rerun()
     if st.session_state.source_error:
-        st.error(
-            "Andmeallika kontroll ebaõnnestus. Kuvatud andmeid ei tohi pidada "
-            "värsketeks. Viga: " + st.session_state.source_error
-        )
+        st.error("Andmeallika kontroll ebaõnnestus. Kuvatud andmeid ei tohi pidada värsketeks. Viga: " + st.session_state.source_error)
     else:
         st.caption("Automaatne andmeallika kontroll: iga 15 sekundi järel (aktiivse seansi ajal).")
+    if st.session_state.last_success:
+        st.caption(
+            f"Andmeallika SHA-256: `{st.session_state.source_hash[:12]}` · "
+            f"Kirjeid allikas: {st.session_state.last_row_count} · "
+            f"Viimane edukas päring: {st.session_state.last_success.strftime('%d.%m.%Y %H:%M:%S %Z')}"
+        )
+
+
+def reset_filters():
+    st.session_state.all_period = True
+    st.session_state.pop("date_saved", None)
+    for key in ["region_filter", "category_filter", "segment_filter"]:
+        st.session_state.pop(key + "_saved", None)
+        st.session_state.pop(key + "_options", None)
+
+
+def stable_multiselect(label, options, key):
+    saved = st.session_state.get(key + "_saved")
+    previous = st.session_state.get(key + "_options")
+    generation = st.session_state.get(key + "_generation", 0)
+    if saved is None or previous != options:
+        generation += 1
+        st.session_state[key + "_generation"] = generation
+    if saved is None or (previous is not None and set(saved) == set(previous)):
+        selected = list(options)
+    else:
+        selected = [item for item in saved if item in options]
+    selection = st.multiselect(label, options, default=selected, key=f"{key}_{generation}")
+    st.session_state[key + "_saved"] = list(selection)
+    st.session_state[key + "_options"] = list(options)
+    return selection
+
+
+def stable_date_input(min_date, max_date):
+    saved = st.session_state.get("date_saved")
+    bounds = (min_date, max_date)
+    generation = st.session_state.get("date_generation", 0)
+    if saved is None or st.session_state.get("date_bounds") != bounds:
+        generation += 1
+        st.session_state.date_generation = generation
+    if saved is None:
+        saved = bounds
+    saved = tuple(max(min_date, min(max_date, d)) for d in saved)
+    selected = st.date_input("Kuupäevavahemik", value=saved, min_value=min_date,
+                             max_value=max_date, key=f"date_filter_{generation}")
+    st.session_state.date_saved = tuple(selected)
+    st.session_state.date_bounds = bounds
+    return selected
 
 
 st.title("🌍 Global Sales Commander")
@@ -105,20 +170,11 @@ with st.sidebar:
     st.text_input("CSV-andmeallika Raw-URL", key="source_url")
     if st.button("↻ Värskenda kohe", use_container_width=True):
         try:
-            fresh_data, fresh_hash = fetch_source(st.session_state.source_url)
-            st.session_state.data_snapshot = fresh_data
-            st.session_state.source_hash = fresh_hash
-            st.session_state.last_success = datetime.now().astimezone()
-            st.session_state.last_row_count = len(fresh_data)
-            st.session_state.source_error = None
-            st.rerun()
+            refresh_snapshot()
         except Exception as exc:
             st.session_state.source_error = str(exc)
-            st.error(f"Andmeallika laadimine ebaõnnestus: {exc}")
-    if st.button("Lähtesta filtrid", use_container_width=True):
-        for key in ["region_filter", "category_filter", "segment_filter", "date_filter", "all_period"]:
-            st.session_state.pop(key, None)
         st.rerun()
+    st.button("Lähtesta filtrid", use_container_width=True, on_click=reset_filters)
 
 # Esmane laadimine: ilma kohaliku varukoopia vaikse kasutamiseta.
 if st.session_state.data_snapshot is None:
@@ -149,16 +205,11 @@ with st.sidebar:
         selected_dates = (min_date, max_date)
         st.caption(f"Kogu periood: {min_date:%d.%m.%Y} – {max_date:%d.%m.%Y}")
     else:
-        selected_dates = st.date_input(
-            "Kuupäevavahemik",
-            value=(min_date, max_date),
-            min_value=min_date,
-            max_value=max_date,
-            key="date_filter",
-        )
-    regions = st.multiselect("Piirkond", regions_all, default=regions_all, key="region_filter")
-    categories = st.multiselect("Tootekategooria", categories_all, default=categories_all, key="category_filter")
-    segments = st.multiselect("Kliendisegment", segments_all, default=segments_all, key="segment_filter")
+        selected_dates = stable_date_input(min_date, max_date)
+
+    regions = stable_multiselect("Piirkond", regions_all, "region_filter")
+    categories = stable_multiselect("Tootekategooria", categories_all, "category_filter")
+    segments = stable_multiselect("Kliendisegment", segments_all, "segment_filter")
 
 if isinstance(selected_dates, (tuple, list)) and len(selected_dates) == 2:
     start_date, end_date = selected_dates
@@ -179,14 +230,6 @@ mask = (
     & df["Kliendisegment"].isin(segments)
 )
 filtered = df.loc[mask].copy()
-
-last_success = st.session_state.last_success
-if last_success:
-    st.caption(
-        f"Andmeallika SHA-256: `{st.session_state.source_hash[:12]}` · "
-        f"Kirjeid allikas: {st.session_state.last_row_count} · "
-        f"Viimane edukas päring: {last_success.strftime('%d.%m.%Y %H:%M:%S %Z')}"
-    )
 
 st.subheader("Põhinäitajad")
 sales_total = filtered["Müügisumma"].sum() if not filtered.empty else 0.0
@@ -307,3 +350,5 @@ st.caption(
     "Andmeid kontrollitakse iga 15 sekundi järel aktiivse brauseriseansi ajal. "
     "Automaatne kontroll ei ole taustateenus pärast lehe sulgemist."
 )
+
+st.caption("Kasutatud versioonid: " + " · ".join(f"{p} {version(p)}" for p in ["streamlit", "pandas", "plotly", "requests"]))
