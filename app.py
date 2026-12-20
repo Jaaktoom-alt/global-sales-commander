@@ -298,7 +298,9 @@ else:
         title="Müügisumma ajas (kuude kaupa)",
         labels={"Kuu": "Kuu", "Müügisumma": "Müügisumma (rahaühikut)"},
     )
-    fig_line.update_layout(hovermode="x unified")
+    fig_line.update_layout(hovermode="closest", separators=", ")
+    fig_line.update_xaxes(tickformat="%m.%Y", hoverformat="%m.%Y")
+    fig_line.update_traces(hovertemplate="Kuu: %{x|%m.%Y}<br>Müügisumma (rahaühikut): %{y:,.2f}<extra></extra>")
     st.plotly_chart(fig_line, use_container_width=True)
 
     # 2. Iga müügikirje eraldi punktina; kahjumlikud kirjed jäävad alles.
@@ -318,6 +320,7 @@ else:
             "Tootekategooria": "Tootekategooria",
         },
     )
+    fig_scatter.update_layout(separators=", ")
     fig_scatter.add_hline(y=0, line_dash="dash", line_color="red", annotation_text="Kasumi nulljoon")
     st.plotly_chart(fig_scatter, use_container_width=True)
 
@@ -335,6 +338,8 @@ else:
         },
         text_auto=",.2f",
     )
+    fig_bar.update_layout(separators=", ")
+    fig_bar.update_traces(hovertemplate="Tootekategooria: %{x}<br>Müügisumma (rahaühikut): %{y:,.2f}<extra></extra>")
     st.plotly_chart(fig_bar, use_container_width=True)
 
 with st.expander("Vaata filtreeritud andmetabelit"):
