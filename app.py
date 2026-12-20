@@ -233,7 +233,7 @@ segment_summary["Marginaal_pct"] = (
 insight_cols = st.columns(3)
 
 if not region_summary.empty:
-    top_region = region_summary.loc[region_summary["Müügisumma"].idxmax()]
+    top_region = region_summary.loc[region_summary["Müügitulu"].idxmax()]
     with insight_cols[0]:
         st.markdown("**🏆 Suurima müügituluga piirkond**")
         st.markdown(f"### {top_region['Piirkond']}")
@@ -275,12 +275,6 @@ with st.expander("Vaata filtreeritud andmetabelit"):
         "filtreeritud_myygiandmed.csv",
         "text/csv",
     )
-
-st.caption(
-    f"Automaatne andmeallika kontroll toimub iga {refresh_seconds} sekundi järel. "
-    "Kontroll käivitub ajal, mil rakenduse vaade on avatud."
-)
-
 
 st.caption(
     f"Automaatne andmeallika kontroll toimub iga {refresh_seconds} sekundi järel. "
